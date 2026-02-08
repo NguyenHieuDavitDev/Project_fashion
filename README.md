@@ -97,7 +97,6 @@ User -> Chọn sản phẩm
      -> Gửi email xác nhận hóa đơn
      -> Email Service gửi hóa đơn (PDF)
 
----
 
 ## III. CÁC TÍNH NĂNG NỔIBẬT
 
@@ -387,7 +386,7 @@ Dashboard thống kê cho Admin:
    - Số đơn hàng theo trạng thái
    - Phân bố khách hàng theo tỉnh/thành phố
 
----
+
 
 ## IV. CÀI ĐẶT VÀ CHẠY DỰ ÁN
 
@@ -628,7 +627,6 @@ npm run build
 
 File được build sẽ nằm trong thư mục `frontend/dist/`. Deploy thư mục này lên web server (Nginx, Apache, etc.)
 
----
 
 ## V. API ENDPOINTS
 
@@ -1001,7 +999,6 @@ Response:
 }
 ```
 
----
 
 ## VI. CÔNG NGHỆ SỬ DỤNG
 
@@ -1225,7 +1222,6 @@ frontend/
    - Xem biểu đồ bán hàng
    - Export báo cáo
 
----
 
 ## IX. TROUBLESHOOTING
 
@@ -1304,7 +1300,6 @@ npm run format
 npm run lint
 ```
 
----
 
 ## XI. DEPLOYMENT
 
@@ -1361,7 +1356,6 @@ npm run lint
    }
    ```
 
----
 
 ## XII. FUTURE IMPROVEMENTS
 
@@ -1377,23 +1371,3 @@ npm run lint
 8. Advanced recommendation engine
 9. Subscription model
 10. API GraphQL
-
----
-
-## XIII. LIÊN HỆ VÀ HỖ TRỢ
-
-- Author: NguyenHieuDavitDev
-- GitHub: https://github.com/NguyenHieuDavitDev/ecommerce
-- Email: your_email@example.com
-- Issues: https://github.com/NguyenHieuDavitDev/ecommerce/issues
-
----
-
-## XIV. LICENSE
-
-UNLICENSED - All rights reserved
-
----
-
-**Cập nhật cuối cùng: January 7, 2026**
-
